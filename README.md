@@ -182,13 +182,6 @@ Sou Engenheiro de Software com foco em **backend, arquitetura distribuída e int
 </div>
 
 <br/>
-## 📅 Atividade em 2026
-
-<div align="center">
-  <!-- Verde clássico do GitHub -->
-  <img width="100%" src="https://ghchart.rshah.org/219A3A/Eduardo-K197" alt="Calendário de contribuições Eduardo-K197" />
-</div>
-<br/>
 
 <!-- RODAPÉ -->
 <p align="center">
