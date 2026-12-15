@@ -1,6 +1,6 @@
 <!-- BANNER SUPERIOR -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:0E3A5D,100:0EA5E9&height=210&section=header&text=Carlos%20Eduardo&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20SaaS%2C%20Fintech%20e%20Arquitetura%20Distribu%C3%ADda&descAlignY=62&descSize=16&animation=fadeIn" alt="Banner Carlos Eduardo" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:0E3A5D,100:0EA5E9&height=210&section=header&text=Eduardo%20Silva&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20SaaS%2C%20Fintech%20e%20Arquitetura%20Distribu%C3%ADda&descAlignY=62&descSize=16&animation=fadeIn" alt="Banner Eduardo Silva" />
 </div>
 
 <!-- TYPING EFFECT -->
